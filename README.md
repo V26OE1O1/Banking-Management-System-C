@@ -8,7 +8,7 @@ A menu-driven Banking Management System developed in C using Data Structures. Th
 
 
 - Create a new bank account
-- Update customer information
+- Update customer information 
 - Delete an existing account
 - View account details
 - Deposit money
