@@ -115,8 +115,6 @@ The PDF available in this repository contains:
 
 B.Tech – Electronics and Telecommunication Engineering
 
-Embedded Systems Trainee – Vector India
-
 ---
 
 Developed as an academic project for learning C programming
